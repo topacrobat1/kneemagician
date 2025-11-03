@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knee Magician - Gallery</title>
+    <meta name="description" content="A gallery of images and videos showing the Knee Magician in use and its benefits.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .floating-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-green-800">Knee Magician</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="index.html" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                        <a href="faq.html" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">FAQ</a>
+                        <a href="gallery.html" class="nav-link text-green-800 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Gallery</a>
+                        <a href="reviews.html" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Reviews</a>
+                        <a href="buy.html" class="nav-link text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Buy</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-green-600 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+                <a href="index.html" class="nav-link block text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="faq.html" class="nav-link block text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">FAQ</a>
+                <a href="gallery.html" class="nav-link block text-green-800 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">Gallery</a>
+                <a href="reviews.html" class="nav-link block text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">Reviews</a>
+                <a href="buy.html" class="nav-link block text-gray-700 hover:text-green-600 px-3 py-2 rounded-md text-base font-medium">Buy</a>
+            </div>
+        </div>
+    </nav>
+
+    <a href="https://wa.me/919529793302?text=I%20want%20to%20buy%20Knee%20Magician" target="_blank" rel="noopener noreferrer" class="floating-btn bg-green-600 hover:bg-green-700 text-white p-4 rounded-full shadow-lg transition-colors">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+        </svg>
+    </a>
+
+    <section id="gallery" class="page-section py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Gallery</h1>
+                <p class="text-xl text-gray-600">See Knee Magician Exercise Board in action</p>
+            </div>
+            <div id="gallery-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <figure class="fade-in">
+                    <img src="p1.jpeg" alt="Bjp leader Sunil Deodhar tried and liked the board" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover cursor-pointer" />
+                    <figcaption class="mt-3 text-center text-sm text-gray-600">Bjp leader Sunil Deodhar tried and liked the board</figcaption>
+                </figure>
+                <figure class="fade-in">
+                    <img src="p2.jpeg" alt="Olympian Amandeep Singh using Knee Magician" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover cursor-pointer" />
+                    <figcaption class="mt-3 text-center text-sm text-gray-600">Olympian Amandeep Singh, experienced and appreciated Knee Magician. He added that this machine should be in ALL GYMS</figcaption>
+                </figure>
+                <figure class="fade-in">
+                    <img src="p3.jpeg" alt="Mrs Geetanjali Kirloskar from Kirloskar group, Chairperson and Managing Director" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover cursor-pointer" />
+                    <figcaption class="mt-3 text-center text-sm text-gray-600">Mrs Geetanjali Kirloskar from Kirloskar group, Chairperson and Managing Director experienced and appreciated this unique product</figcaption>
+                </figure>
+                <figure class="fade-in">
+                    <img src="p4.jpeg" alt="In charge of Cosco sports manufacturer" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover cursor-pointer" />
+                    <figcaption class="mt-3 text-center text-sm text-gray-600">In charge of Cosco sports manufacturer,</figcaption>
+                </figure>
+                <figure class="fade-in">
+                    <img src="p5.jpeg" alt="Relax your legs even while standing - Knee Magician Exercise board" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover cursor-pointer" />
+                    <figcaption class="mt-3 text-center text-sm text-gray-600">
+                        Relax your legs even while standing, Knee Magician Exercise board - Contact Apte 9529793302<br>
+                        Also, business opportunity to sell this amazing product. WhatsApp 9529793302 Apte
+                    </figcaption>
+                </figure>
+                <img src="ex-1.jpeg" alt="Knee Magician ex-1" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-2.jpeg" alt="Knee Magician ex-2" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-3.jpeg" alt="Knee Magician ex-3" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-4.jpeg" alt="Knee Magician ex-4" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-5.jpeg" alt="Knee Magician ex-5" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-6.jpeg" alt="Knee Magician ex-6" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-7.jpeg" alt="Knee Magician ex-7" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-8.jpeg" alt="Knee Magician ex-8" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-9.jpeg" alt="Knee Magician ex-9" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-10.jpeg" alt="Knee Magician ex-10" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                  <img src="ex-11.jpeg" alt="Knee Magician ex-11" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                  <img src="ex-12.jpeg" alt="Knee Magician ex-12" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+               
+                <img src="ex-20.jpeg" alt="Knee Magician ex-20" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                <img src="ex-21.jpeg" alt="Knee Magician ex-21" class="gallery-img rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" />
+                  <video src="vex-1.mp4" poster="vex-1.jpeg" class="gallery-video rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" controls playsinline preload="metadata" title="Knee Magician demo video"></video>
+                  <video src="vex-2.mp4" poster="vex-2.jpeg" class="gallery-video rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" controls playsinline preload="metadata" title="Knee Magician demo video"></video>
+                  <video src="vex-3.mp4" poster="vex-3.jpeg" class="gallery-video rounded-xl shadow-lg w-full h-96 md:h-[40rem] object-cover fade-in cursor-pointer" controls playsinline preload="metadata" title="Knee Magician demo video"></video>
+               </div>
+        </div>
+
+        <!-- Modal -->
+        <div id="img-modal" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50 hidden">
+            <button id="modal-close" class="absolute top-6 right-6 text-white text-3xl font-bold">&times;</button>
+            <button id="modal-prev" class="absolute left-6 top-1/2 transform -translate-y-1/2 text-white text-3xl font-bold px-2 py-1 bg-black bg-opacity-40 rounded-full hover:bg-opacity-70">&#8592;</button>
+            <img id="modal-img" src="" alt="" class="max-w-full max-h-[80vh] rounded-xl shadow-2xl border-4 border-white" />
+            <button id="modal-next" class="absolute right-6 top-1/2 transform -translate-y-1/2 text-white text-3xl font-bold px-2 py-1 bg-black bg-opacity-40 rounded-full hover:bg-opacity-70">&#8594;</button>
+        </div>
+        <script>
+            const images = Array.from(document.querySelectorAll('.gallery-img'));
+            const modal = document.getElementById('img-modal');
+            const modalImg = document.getElementById('modal-img');
+            const modalClose = document.getElementById('modal-close');
+            const modalPrev = document.getElementById('modal-prev');
+            const modalNext = document.getElementById('modal-next');
+            let currentIndex = 0;
+
+            function showModal(index) {
+                currentIndex = index;
+                modalImg.src = images[index].src;
+                modalImg.alt = images[index].alt;
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function hideModal() {
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+
+            function showPrev() {
+                currentIndex = (currentIndex - 1 + images.length) % images.length;
+                showModal(currentIndex);
+            }
+
+            function showNext() {
+                currentIndex = (currentIndex + 1) % images.length;
+                showModal(currentIndex);
+            }
+
+            images.forEach((img, idx) => {
+                img.addEventListener('click', () => showModal(idx));
+            });
+
+            modalClose.addEventListener('click', hideModal);
+            modalPrev.addEventListener('click', (e) => {
+                e.stopPropagation();
+                showPrev();
+            });
+            modalNext.addEventListener('click', (e) => {
+                e.stopPropagation();
+                showNext();
+            });
+
+            // Close modal on background click
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) hideModal();
+            });
+
+            // Keyboard navigation
+            document.addEventListener('keydown', function(e) {
+                if (!modal.classList.contains('hidden')) {
+                    if (e.key === 'ArrowLeft') showPrev();
+                    if (e.key === 'ArrowRight') showNext();
+                    if (e.key === 'Escape') hideModal();
+                }
+            });
+        </script>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4">Knee Magician Exercise Board</h3>
+                <p class="text-gray-400 mb-6">Two minutes to relax & strengthen your legs</p>
+                <div class="flex justify-center space-x-6 mb-6">
+                    <a href="index.html" class="text-gray-400 hover:text-white transition-colors">Home</a>
+                    <a href="faq.html" class="text-gray-400 hover:text-white transition-colors">FAQ</a>
+                    <a href="gallery.html" class="text-gray-400 hover:text-white transition-colors">Gallery</a>
+                    <a href="reviews.html" class="text-gray-400 hover:text-white transition-colors">Reviews</a>
+                    <a href="buy.html" class="text-gray-400 hover:text-white transition-colors">Buy</a>
+                </div>
+                <div class="border-t border-gray-800 pt-6">
+                    <p class="text-gray-400">&copy; 2025 KneeMagician. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
